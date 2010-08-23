@@ -1,0 +1,1 @@
+make -C /usr/src/linux-headers-`uname -r`/ M=`pwd` && sudo make -C /usr/src/linux-headers-`uname -r`/ M=`pwd` modules_install && sudo depmod -e && sudo rmmod dualnottouch && sudo insmod `pwd`/dualnottouch.ko && sudo modprobe dualnottouch && echo "."
