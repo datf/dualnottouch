@@ -8,6 +8,6 @@ Homepage: http://dualnot.com
 
 Package: dualnottouch
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}, inputattach
 Description: <insert up to 60 chars description>
  <insert long description, indented with spaces>
