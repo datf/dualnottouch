@@ -1,5 +1,5 @@
-dualnottouch (2010.08.23-1) unstable; urgency=low
+dualnottouch (0.1.0-1) stable; urgency=low
 
-  * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+  * Initial release (Closes: #1)
 
- -- David Tenreiro <datf@ubuntuaaq1.casa.datf.net>  Mon, 23 Aug 2010 03:19:27 +0200
+ -- Luis Boullosa <luisboullosa@dualnot.com>  Mon, 23 Aug 2010 03:19:27 +0200
