@@ -8,6 +8,6 @@ Homepage: http://dualnot.com
 
 Package: dualnottouch
 Architecture: any
-Depends: dkms (>= 2.1.1.2) 
+Depends: dkms 
 Description: Driver Pantalla Tactil
  Driver Pantalla Tactil
