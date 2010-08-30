@@ -8,6 +8,6 @@ Homepage: http://dualnot.com
 
 Package: dualnottouch
 Architecture: any
-Depends: dkms 
+Depends: dkms, patch, fakeroot, menu | sudo, linux-headers-generic | linux-headers, linux-image 
 Description: Driver Pantalla Tactil
  Driver Pantalla Tactil
