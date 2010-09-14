@@ -2,12 +2,12 @@ Source: dualnottouch
 Section: kernel-modules
 Priority: extra
 Maintainer: Luis Boullosa <luisboullosa@dualnot.com>
-Build-Depends: cdbs, debhelper (>= 7)
+Build-Depends: cdbs, debhelper (>= 7), python-support
 Standards-Version: 3.8.3
 Homepage: http://dualnot.com
 
 Package: dualnottouch
 Architecture: any
-Depends: dkms, patch, fakeroot, menu | sudo, linux-headers-generic | linux-headers, linux-image 
+Depends: ${misc:Depends}, ${shlibs:Depends}, dkms, patch, fakeroot, menu | sudo, linux-headers-generic | linux-headers, linux-image 
 Description: Driver Pantalla Tactil
  Driver Pantalla Tactil
